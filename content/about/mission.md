@@ -6,35 +6,40 @@ showdate: false
 
 ## Our Mission
 
-*[Mission statement placeholder - describe your purpose and what you do]*
+*We prepare students for lives of purpose and opportunity through rigorous college-preparatory learning, strong relationships, and an unwavering commitment to equity and belonging.*
 
-## Our Vision
+## Cedar Grove Beliefs
 
-*[Vision statement placeholder - describe the future state you're working toward]*
+- Every student deserves the opportunity to pursue college.
+- Rigor can be joyful; challenge and belonging must coexist.
+- Passion, problem-solving, critical thinking, and risk taking are central to student growth leading to academic excellence.
+- Teachers and staff must believe and care for every student’s potential.
+- Families and the community are essential partners in student success.
+- We design learning experiences that launch students into adulthood prepared to shape the world.
 
-## Core Values
+## Core Outcomes We Strive For
 
-- **[Value 1]:** [Description placeholder]
-- **[Value 2]:** [Description placeholder]
-- **[Value 3]:** [Description placeholder]
-- **[Value 4]:** [Description placeholder]
+- College readiness that leads to college persistence
+- Student agency and informed choice
+- Strong academic identity and belonging
+- Transferable skills for long‑term success
 
----
+## How the School Structure Produces These Outcomes
 
-## Leadership
+- Expanded and enriched learning time
+- Unapologetically college‑preparatory curriculum
+- Relational, advisory‑based design
+- Choice‑oriented pathways and exposure
+- Systems‑aligned postsecondary preparation
 
-### Jane Doe, Founder & CEO
+## Graduate Profile
 
-Cedar Grove Public Schools is led by Founder and Chief Executive Officer **Jane Doe**. [Leadership bio placeholder - describe experience, background, and qualifications.]
+When students leave Cedar Grove High School, they will be able to:
+- Act as change makers
+- Solve complex problems
+- Make informed, intentional choices
+- Advocate for themselves and others
+- Navigate rigorous academic environments
+- Lead with joy and purpose
+- Learn continuously and adapt
 
-[Additional leadership background placeholder - describe relevant career history, accomplishments, and expertise.]
-
-[Personal connection placeholder - describe what drives the leader's commitment to this work.]
-
-**Where growth has no limits.**
-
----
-
-### Board of Directors
-
-Learn more about our [Board Members](/board/).

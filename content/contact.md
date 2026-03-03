@@ -8,11 +8,11 @@ showdate: false
 
 We'd love to hear from you! To request more information or connect with the team at Cedar Grove Public Schools, please reach out using the information below.
 
-### Jane Doe, Founder & CEO
+### Melissa Pettey, Founder & CEO
 
-**Phone:** [Phone number placeholder]
+**Phone:** 509-953-2320
 
-**Email:** [email@placeholder.com](mailto:email@placeholder.com)
+**Email:** [petteymelissa1@gmail.com](mailto:petteymelissa1@gmail.com)
 
 ---
 
@@ -23,12 +23,6 @@ Whether you have questions about enrollment, want to learn more about our progra
 - **Prospective Families:** Learn about our schools and the enrollment process
 - **Community Partners:** Explore ways to support our students
 - **Educators:** Discover career opportunities with Cedar Grove Public Schools
-
----
-
-## Stay Connected
-
-Follow us on social media to stay up to date with school news and events.
 
 ---
 
