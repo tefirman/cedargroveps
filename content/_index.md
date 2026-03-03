@@ -3,26 +3,28 @@ title: "Welcome to Cedar Grove Public Schools"
 description: "Where growth has no limits. High-expectations, tuition-free public schools preparing every student for success in college and life."
 ---
 
-## Every Child. College Bound.
+## Where growth has no limits.
 
 Cedar Grove Public Schools is a nonprofit public charter school network committed to student growth. We provide high-expectations, tuition-free, open-enrollment public schools in historically underserved communities that prepare every student for success in college and life.
 
 ### Our Vision
 
-*[Vision statement placeholder - describe the future state you're working toward]*
+*We prepare students for lives of purpose and opportunity through rigorous college-preparatory learning, strong relationships, and an unwavering commitment to equity and belonging.*
 
-### Our Core Values
+### Our Beliefs
 
-- **[Value 1]:** [Description placeholder]
-- **[Value 2]:** [Description placeholder]
-- **[Value 3]:** [Description placeholder]
-- **[Value 4]:** [Description placeholder]
+- Every student deserves the opportunity to pursue college.
+- Rigor can be joyful; challenge and belonging must coexist.
+- Passion, problem-solving, critical thinking, and risk taking are central to student growth leading to academic excellence.
+- Teachers and staff must believe and care for every student’s potential.
+- Families and the community are essential partners in student success.
+- We design learning experiences that launch students into adulthood prepared to shape the world.
 
 ### Get Involved
 
-- Learn more [about us](/about/) and our leadership team
-- Explore our [academic programs](/academics/)
-- Start the [admissions process](/admissions/)
+- Read [Our Story](/about/story/) and what makes Cedar Grove unique
+- Learn about our [Mission & Values](/about/mission/)
+- Meet [Our Team](/about/team/)
 - [Contact us](/contact/) with questions
 
 ### Latest News

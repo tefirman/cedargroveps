@@ -1,5 +1,5 @@
 # Site Configuration
-baseURL = "https://example.github.io/cedargroveps/" # Update with your GitHub Pages URL
+baseURL = "https://cedargrovepublicschools.org/"
 title = "Cedar Grove Public Schools"
 copyright = "© 2026 Cedar Grove Public Schools. All rights reserved."
 
@@ -16,3 +16,4 @@ home = ["HTML", "RSS", "JSON"]
 
 [pagination]
 pagerSize = 10
+
